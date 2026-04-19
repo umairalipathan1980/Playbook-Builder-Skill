@@ -2,6 +2,8 @@
 
 A set of Claude Code skills for building and using contract negotiation playbooks. These skills help legal and procurement teams standardize their negotiation positions, streamline contract reviews, and maintain consistent redline language across deals.
 
+**For a detailed explanation of the design and development of this code, see the related article on [*AI Advances*](https://ai.gopubby.com/how-i-used-claude-for-word-add-in-to-review-legal-contracts-7950ae27c0fa?sk=d1c90b442a6a36ac9706953a34f35c74).**
+
 ---
 
 ## Skills Overview
